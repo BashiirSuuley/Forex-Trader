@@ -1,0 +1,6 @@
+streamlit
+plotly==5.18.0
+pandas
+numpy
+requests
+yfinance
